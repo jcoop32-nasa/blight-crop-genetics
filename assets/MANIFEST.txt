@@ -1,0 +1,3 @@
+BATCH_01: Primary shelf-stable corn/okra run
+BATCH_02: Dust-proof seal revision B
+BATCH_03: Reserve export lot (barcode audit)
